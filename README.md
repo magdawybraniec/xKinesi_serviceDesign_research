@@ -1,122 +1,125 @@
-# Spotkanie z Moniką — prep
+# xKinesi — Customer Validation Brief
 
-**Cel:** wyjść ze spotkania z (1) zescope'owanymi formularzami pod 3 grupy, (2) ustalonym formatem czerwcowego sprintu walidacyjnego, (3) wstępną rozmową o dłuższej współpracy.
-
-
----
-
-## Część 1 — Co chcesz uzyskać z tego spotkania (3 konkrety)
-
-1. **Dwa–trzy formularze** (Solo / Practice / Clinic) zbudowane wokół painów + willingness to pay + mechanizmu pull pacjent→provider, oczyszczone z biasu i poukładane w dobrą sekwencję.
-2. **Format sprintu** — ankieta przesiewowa → rozmowy 1:1 z top 8–10 z każdej grupy. Kto, ile, w jakim oknie czasowym.
-3. **Decyzja, którą sprint ma rozstrzygnąć:** patient-led wedge czy provider-first — bo to determinuje unit economics i alokację rundy.
+**Wspólny dokument roboczy:** Magda (xKinesi) × Monika (UX Research / Service Design)
 
 ---
 
-## Część 2 — Tematy do przepracowania z Moniką dziś (po kolei)
+## Po co to badanie
 
-1. **Kręgosłup badania = 4 painy rynku** (poniżej). To jest qualitative research — jej rzemiosło. Pytania mają je *wydobyć*, nie *podpowiedzieć*.
-2. **Trzy grupy = trzy tiery produktu** (Solo / Practice / Clinic). Ułożenie pytań pod każdą, sekwencja, anty-bias (najpierw o ich realnej pracy/życiu, pitch dopiero na końcu).
-3. **Mechanizm pull pacjent→provider** jako kluczowa hipoteza — testujemy z obu stron (czy user chce udostępnić lekarzowi; czy practitioner przyjmie pre-zebrane dane).
-4. **Willingness to pay w każdym tierze** — nie tylko painy. Bo to rozstrzyga, który silnik przychodu ma nogi.
-5. **Format i logistyka sprintu** — ankieta → rozmowy 1:1, rekrutacja z twojej sieci/konferencji.
-6. **Service design (jej druga czapka), jeśli starczy czasu:** journey map + archetypy per tier, oraz używalność patient-owned modelu uprawnień (ten many-to-many graf bez UX zabije usera).
+Ma odpowiedzieć na dwa pytania, które decydują o kierunku produktu i o tym, na co pójdą pieniądze z rundy:
+
+1. **Które painy rynku są realne** — co naprawdę boli userów i specjalistów, a co tylko nam się wydaje.
+2. **Który model wejścia ma lepsze unit economics** — patient-led (pojedynczy user wchodzi pierwszy) czy provider-first (specjalista/klinika onboarduje swoich ludzi).
+
+Wynik karmi wprost roadmapę produktu (tiery **Solo / Practice / Clinic**) oraz slajd „Customer Validation" w decku.
 
 ---
 
-## Część 3 — Framework badania painów: 3 grupy
+## Kontekst w jednym akapicie
 
-### Cztery painy rynku (kręgosłup całości)
+xKinesi to integracyjna platforma longevity: spina dane o jedzeniu, ruchu, śnie, sprawności kostno-szkieletowej i badaniach medycznych w jednym miejscu, tłumaczy je na ludzki język przy wsparciu AI i pozwala specjalistom (za zgodą usera) patrzeć na pełny obraz człowieka. Dane należą do użytkownika — to on decyduje, komu udostępnia wgląd. Produkt ma trzy tiery: **Solo** (pojedynczy user), **Practice** (pojedynczy specjalista dodający kilka osób), **Clinic** (organizacja wielospecjalistyczna). Klinika xKinesi działa jako żywy testbed; pilotaż z pierwszymi pacjentami jest w toku.
+
+---
+
+## Cztery painy rynku (hipoteza do walidacji)
+
+Te cztery painy to roboczy kręgosłup całego badania. Pytania mają je **wydobyć, nie podpowiedzieć** — sprawdzamy, czy ludzie naprawdę tak to czują.
+
 - **User:** brak świadomości, co się ze mną dzieje długoterminowo.
 - **User:** brak nadziei na poprawę, bo brak narzędzi — same dane, zero działania.
-- **Practitioner:** brak feedbacku, co się dzieje z klientem między wizytami.
+- **Specjalista:** brak feedbacku, co się dzieje z klientem między wizytami.
 - **System:** silosowa wiedza, przemęczeni specjaliści.
-
-Każdy formularz testuje, czy dana grupa *naprawdę* tak to czuje — bez wkładania jej tego w usta.
 
 ---
 
-### GRUPA 1 — SOLO (pojedynczy user / ambitne jednostki)
-**Kogo pytasz:** power userzy, ludzie z konferencji i lepszych szkoleń, noszący WHOOP/Oura, quantified-self premium.
-**Decyzja, którą rozstrzyga:** czy ciepły wedge (community) realnie konwertuje na płacącego i czy działa pull do providera.
+## Badanie — trzy grupy
 
-**Pytania (sekwencja: zachowanie → ból → pitch → pricing → commitment):**
+Każda grupa mapuje się na jeden tier produktu. Sekwencja pytań w każdej grupie: **zachowanie → ból → pomysł → pricing → commitment**. Nigdy nie zaczynamy od pitchu.
+
+### GRUPA 1 — SOLO (pojedynczy user)
+**Kogo pytamy:** świadomi userzy, osoby z konferencji i lepszych szkoleń, noszący WHOOP/Oura, quantified-self premium.
+**Co rozstrzyga:** czy pojedynczy user realnie konwertuje na płacącego i czy chce udostępniać dane swojemu specjaliście.
+
 1. Co teraz śledzisz w temacie zdrowia/formy? Wymień wszystko — opaski, apki, badania.
 2. Kiedy ostatnio sprawdziłaś/eś dane z opaski/apki i **co z nimi zrobiłaś/eś**? Opowiedz konkretnie.
 3. Masz poczucie, że rozumiesz, co się z Twoim zdrowiem dzieje w dłuższej perspektywie — czy raczej masz porozrzucane kawałki?
 4. Kiedy ostatnio czułaś/eś frustrację, że masz wyniki/dane, ale nie wiesz, co znaczą albo co z nimi zrobić?
 5. Próbowałaś/eś kiedyś połączyć dane z kilku źródeł (opaska + krew + dieta)? Jak to wyglądało?
-6. ⭐ W ostatnim roku pokazałaś/eś swoje dane z opaski/apki lekarzowi lub fizjo? Co się stało? *(test mechanizmu pull)*
-7. ⭐ Ile teraz wydajesz miesięcznie na zdrowie/formę — opaski, apki, badania, suplementy? Wymień. *(benchmark pricing)*
-8. Gdyby istniało jedno miejsce zbierające wszystkie Twoje dane i tłumaczące na ludzki język + AI mówiące, co to znaczy — ile realnie byłoby warte miesięcznie?
-9. ⭐ Gdybym uruchomiła to za 3 miesiące, zarezerwowałabyś miejsce w becie? *(commitment)*
+6. ⭐ W ostatnim roku pokazałaś/eś swoje dane z opaski/apki lekarzowi lub fizjo? Co się stało?
+7. ⭐ Ile teraz wydajesz miesięcznie na zdrowie/formę — opaski, apki, badania, suplementy? Wymień.
+8. Gdyby istniało jedno miejsce zbierające wszystkie Twoje dane i tłumaczące je na ludzki język + AI mówiące, co to znaczy — ile realnie byłoby warte miesięcznie?
+9. ⭐ Gdyby to ruszyło za 3 miesiące, zarezerwowałabyś miejsce w becie?
 
-**Kluczowy sygnał:** czy ból #1 i #2 są autentyczne + czy chcą udostępniać dane providerowi (to napędza B2B2C) + realna kwota, jaką wydają dziś.
+**Kluczowy sygnał:** czy painy #1 i #2 są autentyczne + czy chcą udostępniać dane specjaliście + realna kwota, jaką wydają dziś.
 
----
+### GRUPA 2 — PRACTICE (pojedynczy specjalista: trener, fizjo, lekarz)
+**Kogo pytamy:** zaawansowani trenerzy, fizjoterapeuci, pojedynczy lekarze — osoby, które mogłyby dodać kilku klientów.
+**Co rozstrzyga:** czy specjalista wie, co zrobić z pełnym obrazem danych klienta, i czy aktywnie dawałby narzędzie swoim klientom.
 
-### GRUPA 2 — PRACTICE (mały practitioner: trener, fizjo, pojedynczy lekarz)
-**Kogo pytasz:** zaawansowani trenerzy, fizjoterapeuci, pojedynczy lekarze — ci, którzy mogliby dodać kilka osób.
-**Decyzja, którą rozstrzyga:** czy provider-led ma sens i czy practitioner w ogóle wie, co zrobić z whole-human data (twoja własna wątpliwość).
-
-**Pytania:**
 1. Jak wygląda Twoje przygotowanie do pracy z klientem długoterminowym? Ile czasu zajmuje przegląd jego historii/danych?
-2. ⭐ Co się dzieje z Twoim klientem **między sesjami** — masz wgląd, czy działasz na ślepo do następnej wizyty? *(feedback gap)*
+2. ⭐ Co się dzieje z Twoim klientem **między sesjami** — masz wgląd, czy działasz na ślepo do następnej wizyty?
 3. Kiedy klient ostatnio przyszedł z danymi z WHOOP/Oura/CGM/Fitatu? Co z tym zrobiłaś/eś?
-4. ⭐ Gdyby klient przyszedł z całością danych już zebraną i streszczoną (dieta, ruch, sen, badania) — **co MUSIAŁOBY tam być**, żeby realnie zmieniło to Twoją pracę z nim? A co byłoby tylko szumem? *(adresuje wprost Twoją wątpliwość „co mi daje jego dieta po operacji")*
+4. ⭐ Gdyby klient przyszedł z całością danych już zebraną i streszczoną (dieta, ruch, sen, badania) — **co MUSIAŁOBY tam być**, żeby realnie zmieniło to Twoją pracę z nim? A co byłoby tylko szumem?
 5. Zdarzyło Ci się przegapić coś u klienta przez rozproszone dane? Konkretny przypadek?
-6. ⭐ Za jakie narzędzia płacisz miesięcznie w swojej praktyce? Wymień kwoty. *(pricing)*
-7. ⭐ Gdyby istniało narzędzie, w którym klient sam zbiera dane, a Ty masz wgląd za jego zgodą — dałabyś/poleciłabyś je swoim klientom? Co by Cię powstrzymało? *(test B2B2C „dającego")*
-8. ⭐ Gdybym miała to za 2 miesiące, chciałabyś być w pierwszej dziesiątce na 3 mies. free + feedback co 2 tyg.? *(commitment)*
+6. ⭐ Za jakie narzędzia płacisz miesięcznie w swojej praktyce? Wymień kwoty.
+7. ⭐ Gdyby istniało narzędzie, w którym klient sam zbiera dane, a Ty masz wgląd za jego zgodą — dałabyś/poleciłabyś je swoim klientom? Co by Cię powstrzymało?
+8. ⭐ Gdyby to było dostępne za 2 miesiące, chciałabyś być w pierwszej dziesiątce na 3 mies. free + feedback co 2 tyg.?
 
-**Kluczowy sygnał:** czy feedback-gap boli + co czyni dane *actionable* dla nich (to projektuje produkt) + czy realnie pchaliby apkę klientom.
-
----
+**Kluczowy sygnał:** czy feedback-gap boli + co czyni dane *actionable* dla specjalisty (to projektuje produkt) + czy realnie pchaliby narzędzie klientom.
 
 ### GRUPA 3 — CLINIC (organizacja wielospecjalistyczna)
-**Kogo pytasz:** właściciele/zarząd klinik łączących orto + fizjo + trenerów, medycyna funkcjonalna, integrative.
-**Decyzja, którą rozstrzyga:** realne tarcie wdrożeniowe (twoja teza „kliniki ślimaczo") + model cenowy B2B + czy chcą wariantu pod własnym brandem.
+**Kogo pytamy:** właściciele/zarząd klinik łączących orto + fizjo + trenerów, medycyna funkcjonalna, integrative.
+**Co rozstrzyga:** realne tarcie wdrożeniowe w klinikach, model cenowy B2B, oraz czy chcą wariantu pod własnym brandem.
 
-**Pytania:**
-1. ⭐ Jak u Was specjaliści (orto, fizjo, trener, dietetyk) wymieniają się info o tym samym kliencie? Widzą te same dane, czy każdy ma swój kawałek? *(silos)*
-2. Ile czasu zespół traci na koordynację/zbieranie danych o jednym kliencie?
+1. ⭐ Jak u Was specjaliści (orto, fizjo, trener, dietetyk) wymieniają się informacją o tym samym kliencie? Widzą te same dane, czy każdy ma swój kawałek?
+2. Ile czasu zespół traci na koordynację i zbieranie danych o jednym kliencie?
 3. Co Was najbardziej różnicuje od konkurencji dziś — i czego klienci szukają, a nie dostają?
-4. ⭐ Jak wygląda u Was decyzja o wdrożeniu nowego narzędzia? Kto decyduje, co jest największym tarciem? *(procurement friction — test tezy o ślimaczeniu)*
+4. ⭐ Jak wygląda u Was decyzja o wdrożeniu nowego narzędzia? Kto decyduje, co jest największym tarciem?
 5. Płacicie za jakieś systemy do zarządzania danymi pacjenta? Ile, co Was w nich wkurza?
-6. ⭐ Gdybyście dawali klientom apkę pod Waszym brandem (oni zbierają dane, Wasz zespół ma wgląd) — to wartość biznesowa czy dodatkowy kłopot? *(B2B2C brand)*
-7. Gdyby model był per-specjalista + per-aktywny-klient — jaki przedział miesięczny w ogóle ma sens dla kliniki Waszej wielkości? *(pricing)*
-8. ⭐ Gotowi na pilotaż z 2–3 klientami, jeśli wdrożenie nie obciąża workflow? *(commitment)*
+6. ⭐ Gdybyście dawali klientom apkę pod Waszym brandem (oni zbierają dane, Wasz zespół ma wgląd) — to wartość biznesowa czy dodatkowy kłopot?
+7. Gdyby model był per-specjalista + per-aktywny-klient — jaki przedział miesięczny w ogóle ma sens dla kliniki Waszej wielkości?
+8. ⭐ Bylibyście gotowi na pilotaż z 2–3 klientami, jeśli wdrożenie nie obciąża Waszego workflow?
 
-**Kluczowy sygnał:** gdzie dokładnie jest tarcie wdrożeniowe (żebyś wiedziała, czy provider-first jest realny, czy fantazja) + czy brand-wariant ich kręci + realny budżet.
+**Kluczowy sygnał:** gdzie dokładnie jest tarcie wdrożeniowe + czy brand-wariant ich kręci + realny budżet.
 
 ---
 
-## Część 4 — Notatki do projektu formularzy (do ostrzenia z Moniką)
+## Zasady projektowania formularzy
 
-- **Ankieta przesiewowa krótka** (5–8 pytań per grupa), z niej rekrutujesz na rozmowy 1:1.
-- **Anty-bias:** nigdy nie zaczynaj od pitchu. Najpierw 20–25 min o ich realnym życiu/pracy, pomysł dopiero na końcu.
-- **Pytaj o przeszłe konkretne zachowania**, nie o hipotetyczne deklaracje („kiedy ostatnio…", nie „czy chciałabyś…").
+- **Krótka ankieta przesiewowa** (5–8 pytań na grupę), z niej rekrutacja na rozmowy 1:1.
+- **Anty-bias:** nigdy nie zaczynamy od pomysłu. Najpierw 20–25 min o realnym życiu/pracy rozmówcy, propozycja dopiero na końcu.
+- **Pytamy o przeszłe konkretne zachowania**, nie o hipotetyczne deklaracje („kiedy ostatnio…", nie „czy chciałabyś…").
 - **Willingness to pay zawsze zakotwiczona** w tym, co już wydają (najpierw realny benchmark, potem hipotetyczna kwota).
-- **Commitment test** w każdej grupie (rezerwacja bety / pilotaż / 1 PLN za zniżkę) — to oddziela „fajny pomysł" od realnego popytu.
+- **Commitment test** w każdej grupie (rezerwacja bety / pilotaż) — oddziela „fajny pomysł" od realnego popytu.
 
 ---
 
-## Część 5 — Scope czerwcowego sprintu (deliverable Moniki)
+## Sprint — 4 tygodnie
 
-- **Tydzień 1:** setup 3 ankiet, teaser w community (IG/LinkedIn/grupy branżowe), DM do 10–15 osób per grupa.
-- **Tydzień 2:** zbieranie + zaproszenia top 8–10 z każdej grupy na rozmowę 30–45 min.
-- **Tydzień 3:** rozmowy 1:1.
-- **Tydzień 4:** synteza → slajd „Customer Validation" do decka (liczby + 3 anonimowe cytaty per grupa) + rekomendacja: patient-led vs provider-first.
-
-**To jest zamknięty, płatny deliverable** — łatwiej go zaproponować Monice niż „luźną konsultację".
+| Tydzień | Co się dzieje |
+|---|---|
+| 1 | Setup 3 ankiet, teaser w community (IG/LinkedIn/grupy branżowe), DM do 10–15 osób na grupę |
+| 2 | Zbieranie odpowiedzi + zaproszenia top 8–10 z każdej grupy na rozmowę 30–45 min |
+| 3 | Rozmowy 1:1 |
+| 4 | Synteza → liczby + 3 anonimowe cytaty na grupę + rekomendacja: patient-led vs provider-first |
 
 ---
 
-## Część 6 — Dłuższa rola (jest chemia, jest zainteresowanie)
+## Zakres współpracy
 
-Monika to dobra koleżanka, jest zainteresowana i jest chemia — więc nie sprzedajesz jej projektu, tylko **wspólnie układacie, jak się w niego wpina**. Widzisz ją w projekcie na stałe, jeśli runda przejdzie.
+**Po stronie Moniki (research + service design):**
+- design badania i formularzy, rekrutacja, rozmowy 1:1, synteza
+- archetypy per tier, journey maps
+- (dłuższa perspektywa) service blueprinty Solo/Practice/Clinic, usability testing produktu, używalność modelu uprawnień patient-owned
 
-Po rundzie: research + service design jako funkcja finansowana z rundy — service blueprinty per tier, archetypy, ongoing usability testing (jej konwersyjne UXR pasuje idealnie), używalność patient-owned modelu uprawnień. Fractional/kontrakt, bo jest na samozatrudnieniu.
+**Po stronie zespołu xKinesi:**
+- integracje techniczne i architektura danych
+- protokoły medyczne i diagnostyczne
+- instrumenty psychologiczne / skale (psycholożka sportu w zespole)
+- model finansowy i pitch
 
-**Dziś:** czerwcowy sprint jako pierwszy konkretny, płatny krok wspólnej pracy + szkic, jak rola rośnie, gdy runda wejdzie. Macie zaufanie i chemię — to skróci wszystko.
+---
+
+*Dokument roboczy — do iteracji wspólnie.*
+
 
