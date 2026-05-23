@@ -120,11 +120,3 @@ Po rundzie: research + service design jako funkcja finansowana z rundy — servi
 
 **Dziś:** czerwcowy sprint jako pierwszy konkretny, płatny krok wspólnej pracy + szkic, jak rola rośnie, gdy runda wejdzie. Macie zaufanie i chemię — to skróci wszystko.
 
----
-
-## Część 7 — Czego NIE wnosić na to spotkanie
-
-- Integracje techniczne (Terra/Vital/HUH, Kinvent, CORA) → Krzysiek.
-- Konkretne protokoły medyczne (które badania) → Twoja domena.
-- Model finansowy / liczby z decka.
-- Instrumenty psychologiczne (gotowe skale) → psycholożka sportu, nie Monika. Z Moniką jest *jak wydobyć painy jakościowo*, nie *które skale wkleić*.
