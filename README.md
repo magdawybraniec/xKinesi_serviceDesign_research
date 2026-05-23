@@ -2,7 +2,6 @@
 
 **Cel:** wyjść ze spotkania z (1) zescope'owanymi formularzami pod 3 grupy, (2) ustalonym formatem czerwcowego sprintu walidacyjnego, (3) wstępną rozmową o dłuższej współpracy.
 
-**Jak wejść:** jako CEO z konkretnym, zamkniętym projektem do współprojektowania z ekspertką — nie z prośbą o przysługę. Masz pilotaż, deck, architekturę, nabór za sobą. To ty przynosisz tu wartość.
 
 ---
 
